@@ -7,6 +7,7 @@
 > Weitere Informationen dazu finden Sie unter [https://github.com/orgs/robert-koch-institut/discussions/1](https://github.com/orgs/robert-koch-institut/discussions/1).
 
 ---------
+
 <!-- HEADER_START: {"lang": "de"} -->
 
 
